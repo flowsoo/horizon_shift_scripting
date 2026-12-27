@@ -125,19 +125,19 @@ categories = {
     ]
 }
 
-# Select a random category
-category = random.choice(list(categories.keys()))
+# Select a random facet
+facet = random.choice(list(categories.keys()))
 
-# Select a random point within that category
-point = random.choice(categories[category])
+# Select a random intention within that facet
+intention = random.choice(categories[facet])
 
 # Display the result
 print("\n" + "=" * 50)
 print("          DAILY PRACTICE")
 print("=" * 50)
 
-print(f"\nCATEGORY:\n{category}")
+print(f"\nFACET:\n{facet}")
 
-print(f"\nPOINT:\n{point}")
+print(f"\nINTENTION:\n{intention}")
 
 print("\n" + "=" * 50)
